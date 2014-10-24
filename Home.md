@@ -33,11 +33,10 @@ with defaults:
 no defaults (necessary in .conf):
 - `UNIX_USER` this variable fills in absolute paths for the rest of the config file and script. It should match the name of the user's home directory.
 - `PROJECT_DIR` absolute path to the location of the analysis folder
-- `ANGSD_DIR`=${PROJECT_DIR}/angsd
+- `ANGSD_DIR`=`${PROJECT_DIR}/angsd`
 - `ANC_SEQ` the path to the ancestral sequence file
 - `REF_SEQ` the path to the reference sequence file
-- `TAXON` the name of the data being analyzed. The script will look for files in the data directory with this name. These files include: ${TAXON}_samples.txt and ${TAXON}_F.txt. If these files are not present, the script will not work correctly. ${TAXON}_samples.txt contains a list of paths to BAM files. Check the data folder for an example. ${TAXON}_F.txt contains inbreeding coefficients for each of these samples. Check the data folder for an example.
-
+- `TAXON` the name of the data being analyzed. The script will look for files in the data directory with this name. These files include: `${TAXON}_samples.txt` and `${TAXON}_F.txt`. If these files are not present, the script will not work correctly. `${TAXON}_samples.txt` contains a list of paths to BAM files. Check the data folder for an example. `${TAXON}_F.txt` contains inbreeding coefficients for each of these samples. Check the data folder for an example.
 
 ## Thetas
 Script filename: `ANGSD_Thetas.sh`
@@ -53,7 +52,7 @@ with defaults:
 - `N_CORES` number of cores to use (default=32)
 - `DO_MAJORMINOR` estimate major/minor alleles (default=1)
 - `DO_MAF` calculate per site frequencies (default=1)
-- `REGIONS` chromosome and region to use (default="1:")
+- `REGIONS` chromosome and region to use (default="1:"). A regions file is also supported, just supply a path to the file for this variable. For example, `REGIONS="${PROJECT_DIR}/data/regions.txt"`. The script will check for the presence of the `/` character in the `REGIONS` variable and use the appropriate flag in ANGSD.
 - `OVERRIDE` this variable will redo analyses. Set to false if you want to skip
 - `SLIDING_WINDOW` this variable, when set to true will enable sliding window analysis
 - `WIN` window size for sliding window analysis
@@ -62,10 +61,10 @@ with defaults:
 no defaults (necessary in .conf):
 - `UNIX_USER` this variable fills in absolute paths for the rest of the config file and script. It should match the name of the user's home directory.
 - `PROJECT_DIR` absolute path to the location of the analysis folder
-- `ANGSD_DIR`=${PROJECT_DIR}/angsd
+- `ANGSD_DIR`=`${PROJECT_DIR}/angsd`
 - `ANC_SEQ` the path to the ancestral sequence file
 - `REF_SEQ` the path to the reference sequence file
-- `TAXON` the name of the data being analyzed. The script will look for files in the data directory with this name. These files include: ${TAXON}_samples.txt and ${TAXON}_F.txt. If these files are not present, the script will not work correctly. ${TAXON}_samples.txt contains a list of paths to BAM files. Check the data folder for an example. ${TAXON}_F.txt contains inbreeding coefficients for each of these samples. Check the data folder for an example.
+- `TAXON` the name of the data being analyzed. The script will look for files in the data directory with this name. These files include: `${TAXON}_samples.txt` and `${TAXON}_F.txt`. If these files are not present, the script will not work correctly. `${TAXON}_samples.txt` contains a list of paths to BAM files. Check the data folder for an example. `${TAXON}_F.txt` contains inbreeding coefficients for each of these samples. Check the data folder for an example.
 
 
 
