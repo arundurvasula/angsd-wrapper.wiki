@@ -89,3 +89,17 @@ no defaults (necessary in .conf):
 Script filename: `ANGSD_2DSFS.sh`
 
 In development.
+
+## Theta graphing
+
+angsd-wrapper contains a shiny application for graphing thetas. This allows interactive plotting of data generated from angsd in the web browser:
+![Interactive Plot of Theta Estimators](http://i.imgur.com/6oFzVap.png)
+
+To use this, you first need a copy of your theta results. If you are using a windowed analysis, you need the *.thetas.gz.pestPG file. If you used a cluster or other remote computer for the analysis, you will need to transfer the file from that computer to your local one. `scp` works well for this. Once you have the file, you can start the shiny application doing the following:
+
+    $ cd scripts/
+    $ R
+    > library(shiny) # if it's not installed, use install.packages("shiny") first, then run this line
+    > runApp("shiny")
+
+A web browser should open and it should look similar to the screenshot above. Initially, it will load the default data included with the package. You can load your data by using the file chooser. If you run into any issues, please submit an Issue on Github.
