@@ -5,9 +5,8 @@ example config file: `ngsFST.conf`
 
 ## Variables
 
-`NSITES`=100000
-`NIND1`=20
-`NIND2`=20
-`BLOCK_SIZE`=20000
-`IS_LOG`=1
-
+- `NSITES`=100000
+- `NIND1`=20
+- `NIND2`=20
+- `BLOCK_SIZE`=20000
+- `IS_LOG`=1
