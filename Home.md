@@ -32,7 +32,7 @@ Each method included in angsd-wrapper has an in-depth on its respective page.
 Nielsen R, Korneliussen T, Albrechtsen A, Li Y, Wang J (2012) [SNP calling, genotype calling, and sample allele frequency estimation from New-Generation Sequencing data.](http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0037558#pone-0037558-g004) PLoS One 7: e37558.
 
 
-###_F_ST_ and PCA methods are detailed in:
+###_FST_ and PCA methods are detailed in:
 
 Fumagalli M, Vieira FG, Korneliussen TS, Linderoth T, Huerta-Sanchez E, Albrechtsen A, Nielsen R (2013) [Quantifying population genetic differentiation from next-generation sequencing data.](http://www.genetics.org/content/195/3/979.abstract) Genetics 195: 979-992.
 
