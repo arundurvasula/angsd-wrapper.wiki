@@ -25,23 +25,23 @@ Scripts should be invoked with `bash` and executed from the toplevel directory s
 Each method included in angsd-wrapper has an in-depth on its respective page.
 
 
-#Publications detailing the methods used in ANGSD or testing the accuracy of ANGSD relative to other approaches
+##ANGSD-related publications
 
-##Methods used in ANGSD are explained in:
+###Methods used in ANGSD are explained in:
 
 Nielsen R, Korneliussen T, Albrechtsen A, Li Y, Wang J (2012) [SNP calling, genotype calling, and sample allele frequency estimation from New-Generation Sequencing data.](http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0037558#pone-0037558-g004) PLoS One 7: e37558.
 
 
-##_F__ST_ and PCA methods are detailed in:
+###_F__ST_ and PCA methods are detailed in:
 
 Fumagalli M, Vieira FG, Korneliussen TS, Linderoth T, Huerta-Sanchez E, Albrechtsen A, Nielsen R (2013) [Quantifying population genetic differentiation from next-generation sequencing data.](http://www.genetics.org/content/195/3/979.abstract) Genetics 195: 979-992.
 
 
-##Estimation of individual inbreeding coefficients are detailed in:
+###Estimation of individual inbreeding coefficients are detailed in:
 
 Vieira FG, Fumagalli M, Albrechtsen A, Nielsen R (2013) [Estimating inbreeding coefficients from NGS data: Impact on genotype calling and allele frequency estimation.](http://genome.cshlp.org/content/23/11/1852.abstract) Genome Res 23: 1852-1861.
 
 
-##A comparison of the accuracy of population genetic analyses using ANGSD versus various SNP calling approaches:
+###A comparison of the accuracy of population genetic analyses using ANGSD versus various SNP calling approaches:
 
 Han E, Sinsheimer JS, Novembre J (2014) [Characterizing bias in population genetic inferences from low-coverage sequencing data.](http://mbe.oxfordjournals.org/content/31/3/723) Mol Biol Evol 31: 723-735.
