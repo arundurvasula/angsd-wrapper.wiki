@@ -37,7 +37,7 @@ Nielsen R, Korneliussen T, Albrechtsen A, Li Y, Wang J (2012) [SNP calling, geno
 Fumagalli M, Vieira FG, Korneliussen TS, Linderoth T, Huerta-Sanchez E, Albrechtsen A, Nielsen R (2013) [Quantifying population genetic differentiation from next-generation sequencing data.](http://www.genetics.org/content/195/3/979.abstract) Genetics 195: 979-992.
 
 
-###Estimation of individual inbreeding coefficients are detailed in:
+###Estimation of individual inbreeding coefficients is detailed in:
 
 Vieira FG, Fumagalli M, Albrechtsen A, Nielsen R (2013) [Estimating inbreeding coefficients from NGS data: Impact on genotype calling and allele frequency estimation.](http://genome.cshlp.org/content/23/11/1852.abstract) Genome Res 23: 1852-1861.
 
