@@ -21,7 +21,7 @@ Scripts should be invoked with `bash` and executed from the toplevel directory s
     $ bash scripts/ANGSD_SFS.sh scripts/SFS_example.conf
 
 
-####Publications reporting the ANGSD program, detailing the methods used in ANGSD, or testing the accuracy of ANGSD relative to other approaches
+Publications reporting the ANGSD program, detailing the methods used in ANGSD, or testing the accuracy of ANGSD relative to other approaches
 
 ###The paper reporting the ANGSD program:
 
