@@ -25,7 +25,7 @@ Publications reporting the ANGSD program, detailing the methods used in ANGSD, o
 
 ###The paper reporting the ANGSD program:
 
-Korneliussen T, Albrechtsen A, Nielsen R (2014) ANGSD: Analysis of Next Generation Sequencing Data. BMC Bioinformatics 15: 356.
+Korneliussen T, Albrechtsen A, Nielsen R (2014) [ANGSD: Analysis of Next Generation Sequencing Data.](http://www.biomedcentral.com/1471-2105/15/356) BMC Bioinformatics 15: 356.
 
 
 ###Methods used in ANGSD are explained in:
