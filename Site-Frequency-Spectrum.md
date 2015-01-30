@@ -8,7 +8,7 @@
 
 with defaults:
 - `DO_SAF` create SFS (default=2)
-- `UNIQUE_ONLY` uniquely mapped reads (default=1)
+- `UNIQUE_ONLY` uniquely mapped reads (default=0)
 - `MIN_BASEQUAL` minimum base quality (default=20)
 - `BAQ` adjust qscores around indels (as SAMtools) (default=1)
 - `MIN_IND` minimum number of individuals needed to use site (default=1)
