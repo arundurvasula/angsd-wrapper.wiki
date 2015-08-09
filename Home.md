@@ -3,3 +3,5 @@ angsd-wrapper is a project that attempts to streamline analysis in ANGSD with re
 **For installation instructions**: https://github.com/arundurvasula/angsd-wrapper/wiki/Installation
 
 **For Frequently Asked Questions/other useful information**: https://github.com/arundurvasula/angsd-wrapper/wiki/FAQ
+
+**For a list of methods implemented in angsd-wrapper**: https://github.com/arundurvasula/angsd-wrapper/wiki/Methods 
