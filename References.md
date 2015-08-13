@@ -13,14 +13,20 @@ Nielsen R, Korneliussen T, Albrechtsen A, Li Y, Wang J (2012) [SNP calling, geno
 
 ###FST and PCA methods are detailed in:
 
-Fumagalli M, Vieira FG, Korneliussen TS, Linderoth T, Huerta-Sanchez E, Albrechtsen A, Nielsen R (2013) Quantifying population genetic differentiation from next-generation sequencing data. Genetics 195: 979-992.
+Fumagalli M, Vieira FG, Korneliussen TS, Linderoth T, Huerta-Sanchez E, Albrechtsen A, Nielsen R (2013) [Quantifying population genetic differentiation from next-generation sequencing data.](http://www.genetics.org/content/195/3/979.abstract) Genetics 195: 979-992.
 
 
 ###Estimation of individual inbreeding coefficients are detailed in:
 
-Vieira FG, Fumagalli M, Albrechtsen A, Nielsen R (2013) Estimating inbreeding coefficients from NGS data: Impact on genotype calling and allele frequency estimation. Genome Res 23: 1852-1861.
+Vieira FG, Fumagalli M, Albrechtsen A, Nielsen R (2013) [Estimating inbreeding coefficients from NGS data: Impact on genotype calling and allele frequency estimation.](http://genome.cshlp.org/content/23/11/1852.abstract) Genome Res 23: 1852-1861.
 
 
 ###A comparison of the accuracy of population genetic analyses using ANGSD versus various SNP calling approaches:
 
-Han E, Sinsheimer JS, Novembre J (2014) Characterizing bias in population genetic inferences from low-coverage sequencing data. Mol Biol Evol 31: 723-735.
+Han E, Sinsheimer JS, Novembre J (2014) [Characterizing bias in population genetic inferences from low-coverage sequencing data.](http://mbe.oxfordjournals.org/content/early/2013/11/27/molbev.mst229.abstract) Mol Biol Evol 31: 723-735.
+
+###ANGSD-related papers
+
+Vieira, FG, Lassalle F, Korneliussen TS, Fumagalli M (2015) [Improving the estimation of genetic distances from Next Generation Sequencing data.] (http://onlinelibrary.wiley.com/doi/10.1111/bij.12511/abstract) Biol J Linn Soc 
+
+
