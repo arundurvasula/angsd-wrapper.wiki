@@ -1,3 +1,17 @@
+New tutorial outline (comments welcome)
+
+1. clone angsd-wrapper
+2. wget data
+3. set up common.conf
+4. run SFS
+5. run theta
+6. visualize both with shiny
+
+(comments welcome!)
+
+---
+old:
+
 Welcome! This page will walk you through basic population genetic analysis using ANGSD and angsd-wrapper.
 
 # Data preparation
