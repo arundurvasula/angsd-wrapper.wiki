@@ -8,7 +8,7 @@ Korneliussen T, Albrechtsen A, Nielsen R (2014) [ANGSD: Analysis of Next Generat
 
 ###Methods used in ANGSD are explained in:
 
-Nielsen R, Korneliussen T, Albrechtsen A, Li Y, Wang J (2012) SNP calling, genotype calling, and sample allele frequency estimation from New-Generation Sequencing data. PLoS One 7: e37558.
+Nielsen R, Korneliussen T, Albrechtsen A, Li Y, Wang J (2012) [SNP calling, genotype calling, and sample allele frequency estimation from New-Generation Sequencing data.](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0037558) PLoS One 7: e37558.
 
 
 ###FST and PCA methods are detailed in:
