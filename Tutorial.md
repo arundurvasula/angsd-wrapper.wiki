@@ -7,8 +7,6 @@ New tutorial outline (comments welcome)
 5. run theta
 6. visualize both with shiny
 
-(comments welcome!)
-
 ---
 old:
 
