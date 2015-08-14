@@ -1,7 +1,7 @@
 New tutorial outline (comments welcome)
 
 1. clone angsd-wrapper
-2. wget data
+2. wget data (http://de.iplantcollaborative.org/dl/d/3A541C91-A66A-4651-949D-4E65028C4A2F/iplant.zip)
 3. set up common.conf
 4. run SFS
 5. run theta
