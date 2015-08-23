@@ -1,3 +1,38 @@
+Welcome! This is a short guide to population genetics analysis using angsd-wrapper. We will be using a test data set containing sequence from *Oryza sativa* and *Oryza glumaepetula*. First, we need to clone the angsd-wrapper repository. You need to have git installed to do this. Alternatively, you can download a zip file from the [releases page](https://github.com/arundurvasula/angsd-wrapper/releases) or use the download zip button on the home page of the repository.
+
+    $ git clone https://github.com/arundurvasula/angsd-wrapper.git aw-tutorial
+    $ cd aw-tutorial/
+
+angsd-wrapper comes with its own version of ANGSD to prevent compatibility breaking changes in ANGSD from affecting angsd-wrapper and comes with a few other programs. In order to compile these programs, you must run make:
+
+    $ cd angsd; make
+    $ cd ../ngsPopGen/; make
+    $ cd ../ngsF/; make
+
+Great! Now we're ready to get the example data.
+
+    $ cd ../data
+    $ wget http://de.iplantcollaborative.org/dl/d/3A541C91-A66A-4651-949D-4E65028C4A2F/iplant.zip
+    $ unzip -j iplant.zip
+
+The example data should now be in the data folder. Now we need to change the `Common_Variables.conf` file to point to the correct paths.
+
+    $ nano scripts/Common_Variables.conf
+
+Modify this line to point to your cloned directory:
+
+    PROJECT_DIR=${HOME}/rilab/aw-tutorial
+
+And these two lines to point to the reference and ancestral sequences.
+
+    #   Reference genome sequence
+    REF_SEQ=${DATA_DIR}/reference.Oryza_sativa.IRGSP-1.0.23.dna.genome_chr.fa.gz
+    #   Ancestral sequence
+    ANC_SEQ=${DATA_DIR}/ancestral.merid_japonica_chr.fa.gz
+
+Great! Now we're ready to calculate a site frequency spectrum on the data. The script to do this is called `scripts/Site_Frequency_Spectrum.sh` and the variables are stored in `scripts/Site_Frequency_Spectrum.conf`
+
+---
 New tutorial outline (comments welcome)
 
 1. clone angsd-wrapper
