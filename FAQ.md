@@ -10,7 +10,7 @@ Answer: ANGSD was designed to perform most population genetic analyses without t
 
 Question: Where can I find the step-by-step process for running angsd-wrapper?
 
-Answer: We are working on tutorials that will demonstrate the most common analyses conducted with ANGSD and angsd-wrapper.
+Answer: We are working on [tutorials](https://github.com/arundurvasula/angsd-wrapper/wiki/Tutorial) that will demonstrate the most common analyses conducted with ANGSD and angsd-wrapper.
 
 
 Question: Do I need an outgroup sequence to use ANGSD and angsd-wrapper? 
