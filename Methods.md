@@ -1,12 +1,19 @@
-**[insert links to all methods here]**
+[2D Site Frequency Spectrum](https://github.com/arundurvasula/angsd-wrapper/wiki/2D-Site-Frequency-Spectrum)
 
-2D Site Frequency Spectrum
-ABBA BABA/D-Stat
-Admixture
-Ancestral Sequence
-Fst
-Genotype Likelihoods
-Inbreeding Coefficients
-Principle Components Analysis
-Site Frequency Spectrum
-Thetas Calculator
+[ABBA BABA/D-Stat](https://github.com/arundurvasula/angsd-wrapper/wiki/ABBA-BABA)
+
+[Admixture](https://github.com/arundurvasula/angsd-wrapper/wiki/NGS-Admix)
+
+[Ancestral Sequence](https://github.com/arundurvasula/angsd-wrapper/wiki/Ancestral-Sequence)
+
+[Fst](https://github.com/arundurvasula/angsd-wrapper/wiki/ngsTools-FST)
+
+[Genotype Likelihoods](https://github.com/arundurvasula/angsd-wrapper/wiki/Genotype-Likelihoods)
+
+[Inbreeding Coefficients](https://github.com/arundurvasula/angsd-wrapper/wiki/Inbreeding-Coefficients)
+
+[Principle Components Analysis](https://github.com/arundurvasula/angsd-wrapper/wiki/Principle-Components-Analysis)
+
+[Site Frequency Spectrum](https://github.com/arundurvasula/angsd-wrapper/wiki/Site-Frequency-Spectrum)
+
+[Thetas Calculator](https://github.com/arundurvasula/angsd-wrapper/wiki/Thetas)
