@@ -32,6 +32,45 @@ And these two lines to point to the reference and ancestral sequences.
 
 Great! Now we're ready to calculate a site frequency spectrum on the data. The script to do this is called `scripts/Site_Frequency_Spectrum.sh` and the variables are stored in `scripts/Site_Frequency_Spectrum.conf`
 
+In the configuration file, we need to point the `TAXON` variable to our test data:
+
+    TAXON=test
+    TAXON_LIST=${DATA_DIR}/${TAXON}_samples.txt
+    TAXON_INBREEDING=${DATA_DIR}/${TAXON}_F.txt
+
+Now we can run the site frequency spectrum calculation by running the script:
+
+    $ sbatch -p bigmemm scripts/Site_Frequency_Spectrum.sh scripts/Site_Frequency_Spectrum.conf
+
+You should get a few files in your results directory. The one that contains the site frequency spectrum to graph is called `test_DerivedSFS`. The other files can be used as inputs to other commands. In order to graph the site frequency spectrum, we need to open up the shiny web app. If the server you are connected to has a web browser, you can do it directly on there. If it doesn't, you need to copy the results onto your local computer and run the web app there.
+
+If this is the case, you need to clone angsd-wrapper on your local computer: 
+
+    $ git clone https://github.com/arundurvasula/angsd-wrapper.git aw-tutorial
+    $ cd aw-tutorial
+
+And copy your results file (I use `scp`):
+
+    $ scp name@server.address.edu:~/rilab/aw-tutorial/results/test_DerivedSFS ./
+
+You need to make sure you have the dependencies installed:
+
+    > install.packages("shiny")
+    > install.packages("ape")
+    > install.packages("Hmisc")
+    > install.packages("lattice")
+    > source("http://bioconductor.org/biocLite.R")
+    > biocLite("genomeIntervals")
+    > install.packages("data.table")
+
+Once they are installed, you can run the shiny app:
+
+    $ R
+    > library(shiny)
+    > runApp("scripts/shiny")
+
+A webpage should open up in your browser. To graph the site frequency spectrum, click the SFS tab and choose your file. Once you upload the file you should get a graph of your site frequency spectrum. You can save this graph by right clicking and saving the image. If you are following the tutorial, you should get a funky looking graph like this:
+![Funky SFS](http://i.imgur.com/YJWujP1.png)
 ---
 New tutorial outline (comments welcome)
 
