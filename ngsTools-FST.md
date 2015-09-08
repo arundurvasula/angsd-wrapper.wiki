@@ -21,18 +21,18 @@ in order to get FST results. See the [method page](https://github.com/arundurvas
 - R script converter: `SFS_to_FST.R` (should be in the scripts dir and will be automatically called)
 
 #### Necessary input files
-- `${RESULTS_DIR}/${TAXON1}_Intergenic_Conditioned`
-- `${RESULTS_DIR}/${TAXON2}_Intergenic_Conditioned`
-- `${RESULTS_DIR}/intersect.${TAXON1}.${TAXON2}_intergenic.txt`
-- `${RESULTS_DIR}/2DSFS_Intergenic.${TAXON1}.${TAXON2}.sfs`
-- `${DATA_DIR}/${TAXON1}_samples.txt`
-- `${DATA_DIR}/${TAXON2}_samples.txt`
-- `${DATA_DIR}/${TAXON1}_F.txt`
-- `${DATA_DIR}/${TAXON1}_F.txt`
+- `${RESULTS_DIR}/${TAXON1}_Intergenic_Conditioned` output from 2DSFS
+- `${RESULTS_DIR}/${TAXON2}_Intergenic_Conditioned` output from 2DSFS
+- `${RESULTS_DIR}/intersect.${TAXON1}.${TAXON2}_intergenic.txt` output from 2DSFS
+- `${RESULTS_DIR}/2DSFS_Intergenic.${TAXON1}.${TAXON2}.sfs` output from 2DSFS
+- `${DATA_DIR}/${TAXON1}_samples.txt` bam list
+- `${DATA_DIR}/${TAXON2}_samples.txt` bam list
+- `${DATA_DIR}/${TAXON1}_F.txt` inbreeding coefficients
+- `${DATA_DIR}/${TAXON1}_F.txt` inbreeding coefficients
 
 ## Output files
-- `${RESULTS_DIR}/{TAXON1}.${TAXON2}.fst`
-- `${RESULTS_DIR}/2DSFS_Intergenic.${TAXON1}.${TAXON2}.converted.sfs`
+- `${RESULTS_DIR}/{TAXON1}.${TAXON2}.fst` fst results
+- `${RESULTS_DIR}/2DSFS_Intergenic.${TAXON1}.${TAXON2}.converted.sfs` intermediate file
 
 The *.converted.sfs outfile is a file format conversion to make the ANGSD 2DSFS prior compatible with the NGS FST script. The *.fst outfile will contain results in a tab-delimited file with columns "A, AB, f, FST, Pvar; where A is the expectation of genetic variance between populations, AB is the expectation of the total genetic variance, f is the correcting factor for the ratio of expectations, FST is the per-site FST value, Pvar is the probability for the site of being variable" ([mfumagalli](https://github.com/mfumagalli/ngsPopGen)). There are no headers in the *.fst outfile.
 
