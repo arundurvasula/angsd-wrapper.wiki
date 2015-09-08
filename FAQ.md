@@ -2,6 +2,10 @@
 
 Answer: Yes! A second version is already in the works; this version will include simplified configuration files and work with the latest version of ANGSD.
 
+**Question: Can I use my own version of ANGSD?**
+
+Answer: No, you should use the version of ANGSD included with angsd-wrapper.
+
 **Question: When I try to compile ANGSD, the following error is reported: `/usr/bin/ld cannot find -lz`**
 
 Answer: Generally this error appears when your system doesn't have the required version of zlib. If you are working on computing cluster, contact your system administrator. 
