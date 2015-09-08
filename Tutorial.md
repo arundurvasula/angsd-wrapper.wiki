@@ -95,3 +95,12 @@ Great! Now we can run the script:
 
     sbatch -p bigmemm scripts/Thetas_Calculator.sh scripts/Thetas_Calculator.conf
 
+We can visualize this the same way as before with the site frequency spectrum. The file we are interested in is called test_Diversity.thetas.gz.pestPG:
+
+    $scp name@server.address.edu:~/rilab/aw-tutorial/results/test_Diversity.thetas.gz.pestPG ./
+
+Once you upload the file into the web app, you should get two graphs that look like this:
+![](http://i.imgur.com/gZemo59.png)
+![](http://i.imgur.com/ZjfQhhZ.png)
+
+You can view these graphs interactively by using the controls on the side. You can switch between estimators of theta and neutrality statistics with the drop down menus and zoom in on regions of interest with the Base start and end position number fields. You can also add lowess curves to the graphs and include gene annotations by uploading a GFF3 file that corresponds to your species. 
