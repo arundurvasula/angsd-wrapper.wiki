@@ -2,7 +2,7 @@ ANSGD 2DSFS calculation. See [ANGSD](http://popgen.dk/angsd/index.php/2d_SFS_Est
 
 This method is a necessary first step in order to calculate [Fst](https://github.com/arundurvasula/angsd-wrapper/wiki/ngsTools-FST).
 
-To run this method, you would run:
+To use this method, you would run:
 
 ```
 bash ./scripts/2DSFS.sh ./scripts/2DSFS_TAXON1.TAXON2.conf
