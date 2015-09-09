@@ -36,14 +36,14 @@ with the proper taxa names filled in. See the [method page](https://github.com/a
 
 The *.converted.sfs outfile is a file format conversion to make the ANGSD 2DSFS prior compatible with the NGS FST script. The *.fst outfile will contain results in a tab-delimited file with columns "A, AB, f, FST, Pvar; where A is the expectation of genetic variance between populations, AB is the expectation of the total genetic variance, f is the correcting factor for the ratio of expectations, FST is the per-site FST value, Pvar is the probability for the site of being variable" ([mfumagalli](https://github.com/mfumagalli/ngsPopGen)). There are no headers in the *.fst outfile.
 
-## Mandatory Fst.conf Variables
+## Mandatory `FST_TAXON1.TAXON2.conf` Variables
 
 - `TAXON1`
 - `TAXON2`
 
 **make sure to keep note of these as the order matters in the outfiles**
 
-## Optional Fst.conf Variables
+## Optional `FST_TAXON1.TAXON2.conf` Variables
 
 - `DO_SAF` creates SFS (default=2)
 - `UNIQUE_ONLY` uniquely mapped reads (default=0)
