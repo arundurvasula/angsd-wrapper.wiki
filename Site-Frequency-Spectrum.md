@@ -10,16 +10,15 @@ bash ./scripts/SFS.sh ./scripts/SFS_TAXON.conf
 
 with the proper taxon name filled in.
 
-- Script filename: `scripts/SFS.sh`
-- Configuration file file: `scripts/SFS_TAXON.conf`
-- Official documentation for method: http://popgen.dk/angsd/index.php/SFS_Estimation
-
 ## Input files
 
+#### Scripts
 - `scripts/SFS.sh`
 - `scripts/SFS_TAXON.conf`
-- `data/TAXON_samples.txt`
-- `data/TAXON_F.txt`
+
+#### Necessary input files
+- `data/TAXON_samples.txt` bam list
+- `data/TAXON_F.txt` inbreeding coefficients
 
 ## Output files
 
