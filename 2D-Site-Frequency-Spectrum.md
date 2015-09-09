@@ -46,7 +46,7 @@ with the proper taxa names filled in.
 
 The `2DSFS_Intergenic.*.sfs` file will contain the 2DSFS results in matrix form. Files labeled as `Conditioned` are the results of the second SFS calculation conditioned on sites in the intersect file. The intersect file is needed for Fst analysis.
 
-## Mandatory 2D_Site_Frequency_Spectrum.conf variables
+## Mandatory `2DSFS_TAXON1.TAXON2.conf` variables
 
 - `TAXON1` first taxon name
 - `TAXON2` second taxon name
@@ -56,7 +56,7 @@ The `2DSFS_Intergenic.*.sfs` file will contain the 2DSFS results in matrix form.
 - `TAXON_INBREEDING2` filename of second taxon inbreeding coefficients
 - `REGIONS` either in the format of `chromosome:` for a single chromosome or a filename of a list of regions in this format
 
-## Optional 2D_Site_Frequency_Spectrum.conf variables
+## Optional `2DSFS_TAXON1.TAXON2.conf` variables
 
 - `DO_SAF` creates SFS (default=2)
 - `UNIQUE_ONLY` uniquely mapped reads (default=0)
