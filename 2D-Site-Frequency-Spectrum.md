@@ -2,47 +2,47 @@ ANSGD 2DSFS calculation. See [ANGSD](http://popgen.dk/angsd/index.php/2d_SFS_Est
 
 This method is a necessary first step in order to calculate [Fst](https://github.com/arundurvasula/angsd-wrapper/wiki/ngsTools-FST).
 
-To run this method, something like:
+To run this method, you would run:
 
 ```
-bash ./scripts/ANGSD_2DSFS.sh ./scripts/2dsfs_allo.symp.conf
+bash ./scripts/2DSFS.sh ./scripts/2DSFS_TAXON1.TAXON2.conf
 ```
 
-should be run.
+with the proper taxa names filled in.
 
 ## Input files
 
 #### Scripts
-- Script filename: `2D_Site_Frequency_Spectrum.sh`
-- example configuration file: `2D_Site_Frequency_Spectrum.conf`
+- Script filename: `2DSFS.sh`
+- example configuration file: `2DSFS_TAXON1.TAXON2.conf`
 
 #### Necessary input files
-- `${DATA_DIR}/${TAXON1}_samples.txt` bam list
-- `${DATA_DIR}/${TAXON1}_F.txt` inbreeding coefficients
-- `${DATA_DIR}/${TAXON2}_samples.txt` bam list
-- `${DATA_DIR}/${TAXON2}_F.txt` inbreeding coefficients
+- `data/TAXON1_samples.txt` bam list
+- `data/TAXON1_F.txt` inbreeding coefficients
+- `data/TAXON2_samples.txt` bam list
+- `data/TAXON2_F.txt` inbreeding coefficients
 
 ## Output files
-- `${RESULTS_DIR}/${TAXON1}_Intergenic.arg` details of arguments
-- `${RESULTS_DIR}/${TAXON1}_Intergenic.saf` site frequency data
-- `${RESULTS_DIR}/${TAXON1}_Intergenic.mafs.gz` minor allele frequencies
-- `${RESULTS_DIR}/${TAXON1}_Intergenic.saf.pos.gz` position data of the saf file
-- `${RESULTS_DIR}/${TAXON2}_Intergenic.arg` details of arguments
-- `${RESULTS_DIR}/${TAXON2}_Intergenic.saf` site frequency data
-- `${RESULTS_DIR}/${TAXON2}_Intergenic.mafs.gz` minor allele frequencies
-- `${RESULTS_DIR}/${TAXON2}_Intergenic.saf.pos.gz` position data of the saf file
-- `${RESULTS_DIR}/intersect.${TAXON1}.${TAXON2}_intergenic.txt` overlapping sites of both taxa
-- `${RESULTS_DIR}/intersect.${TAXON1}.${TAXON2}_intergenic.txt.bin` binary intersect file
-- `${RESULTS_DIR}/intersect.${TAXON1}.${TAXON2}_intergenic.txt.idx` intersect file index
-- `${RESULTS_DIR}/${TAXON1}_Intergenic_Conditioned.arg` details of arguments
-- `${RESULTS_DIR}/${TAXON1}_Intergenic_Conditioned.saf` site frequency data
-- `${RESULTS_DIR}/${TAXON1}_Intergenic_Conditioned.mafs.gz` minor allele frequencies
-- `${RESULTS_DIR}/${TAXON1}_Intergenic_Conditioned.saf.pos.gz` position data of the saf file
-- `${RESULTS_DIR}/${TAXON2}_Intergenic_Conditioned.arg` details of arguments
-- `${RESULTS_DIR}/${TAXON2}_Intergenic_Conditioned.saf` site frequency data
-- `${RESULTS_DIR}/${TAXON2}_Intergenic_Conditioned.mafs.gz` minor allele frequencies
-- `${RESULTS_DIR}/${TAXON2}_Intergenic_Conditioned.saf.pos.gz` position data of the saf file
-- `${RESULTS_DIR}/2DSFS_Intergenic.${TAXON1}.${TAXON2}.sfs` 2DSFS results
+- `results/TAXON1_Intergenic.arg` details of arguments
+- `results/TAXON1_Intergenic.saf` site frequency data
+- `results/TAXON1_Intergenic.mafs.gz` minor allele frequencies
+- `results/TAXON1_Intergenic.saf.pos.gz` position data of the saf file
+- `results/TAXON2_Intergenic.arg` details of arguments
+- `results/TAXON2_Intergenic.saf` site frequency data
+- `results/TAXON2_Intergenic.mafs.gz` minor allele frequencies
+- `results/TAXON2_Intergenic.saf.pos.gz` position data of the saf file
+- `results/intersect.TAXON1.TAXON2_intergenic.txt` overlapping sites of both taxa
+- `results/intersect.TAXON1.TAXON2_intergenic.txt.bin` binary intersect file
+- `results/intersect.TAXON1.TAXON2_intergenic.txt.idx` intersect file index
+- `results/TAXON1_Intergenic_Conditioned.arg` details of arguments
+- `results/TAXON1_Intergenic_Conditioned.saf` site frequency data
+- `results/TAXON1_Intergenic_Conditioned.mafs.gz` minor allele frequencies
+- `results/TAXON1_Intergenic_Conditioned.saf.pos.gz` position data of the saf file
+- `results/TAXON2_Intergenic_Conditioned.arg` details of arguments
+- `results/TAXON2_Intergenic_Conditioned.saf` site frequency data
+- `results/TAXON2_Intergenic_Conditioned.mafs.gz` minor allele frequencies
+- `results/TAXON2_Intergenic_Conditioned.saf.pos.gz` position data of the saf file
+- `results/2DSFS_Intergenic.TAXON1.TAXON2.sfs` 2DSFS results
 
 The `2DSFS_Intergenic.*.sfs` file will contain the 2DSFS results in matrix form. Files labeled as `Conditioned` are the results of the second SFS calculation conditioned on sites in the intersect file. The intersect file is needed for Fst analysis.
 
