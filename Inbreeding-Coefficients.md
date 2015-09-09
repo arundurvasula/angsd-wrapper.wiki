@@ -27,13 +27,13 @@ example configuration file: `F_TAXON.conf`
 
 Final results are in the `*.indF` file. Files labeled `*.approx.indF` are rough estimate files to speed up analysis in the full EM step of the calculation.
 
-## Mandatory `Inbreeding_Coefficients_Estmiator.conf` variables
+## Mandatory `F_TAXON.conf` variables
 - `TAXON` name of taxon used
 - `TAXON_LIST` filename of bam list
 - `ANC_SEQ` filename of ancestral sequence used **this should already be in your common variables file**
 - `REF_SEQ` filename of reference sequence used **this should already be in your common variables file**
 
-## Optional `Inbreeding_Coefficients_Estmiator.conf` variables
+## Optional `F_TAXON.conf` variables
 - `MIN_BASEQUAL` minimum base quality (default=20) 
 - `GT_LIKELIHOOD` estimate genotype likelihoods (default=1)
 - `DO_GLF` type of GL output filetype (default=3)
