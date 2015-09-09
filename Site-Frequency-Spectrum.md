@@ -1,30 +1,40 @@
-# Site Frequency Spectrum
+ANSGD SFS calculation. See [ANGSD](http://popgen.dk/angsd/index.php/SFS_Estimation) for full details on this method.
 
-- Script filename: `scripts/Site_Frequency_Spectrum.sh`
-- Configuration file file: `scripts/Site_Frequency_Spectrum.conf`
+This method is a necessary first step in order to calculate [Thetas](https://github.com/arundurvasula/angsd-wrapper/wiki/Thetas).
+
+To use this method, you would run:
+
+```
+bash ./scripts/SFS.sh ./scripts/SFS_TAXON.conf
+```
+
+with the proper taxon name filled in.
+
+- Script filename: `scripts/SFS.sh`
+- Configuration file file: `scripts/SFS_TAXON.conf`
 - Official documentation for method: http://popgen.dk/angsd/index.php/SFS_Estimation
 
 ## Input files
 
-- `scripts/Site_Frequency_Spectrum.sh`
-- `scripts/Site_Frequency_Spectrum.conf`
-- `data/${TAXON}_samples.txt`
-- `data/${TAXON}_F.txt`
+- `scripts/SFS.sh`
+- `scripts/SFS_TAXON.conf`
+- `data/TAXON_samples.txt`
+- `data/TAXON_F.txt`
 
 ## Output files
 
-- `results/${TAXON}_DerivedSFS`
-- `results/${TAXON}_SFSOut.beagle.gz`
-- `results/${TAXON}_SFSOut.mafs.gz`
-- `results/${TAXON}_SFSOut.saf`
-- `results/${TAXON}_SFSOut.arg`
-- `results/${TAXON}_SFSOut.saf.pos.gz`
+- `results/TAXON_DerivedSFS`
+- `results/TAXON_SFSOut.beagle.gz`
+- `results/TAXON_SFSOut.mafs.gz`
+- `results/TAXON_SFSOut.saf`
+- `results/TAXON_SFSOut.arg`
+- `results/TAXON_SFSOut.saf.pos.gz`
 
-## Mandatory Variables in `Site_Frequency_Spectrum.conf`
+## Mandatory `SFS_TAXON.conf` Variables
 
 - `TAXON`
 
-## Optional Variables in `Site_Frequency_Spectrum.conf`
+## Optional `SFS_TAXON.conf` Variables
 
 with defaults:
 - `DO_SAF` create SFS (default=2)
