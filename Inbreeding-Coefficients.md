@@ -1,27 +1,29 @@
 Method for calculating inbreeding coefficients using [ngsF](https://github.com/fgvieira/ngsF). See the [paper](http://genome.cshlp.org/content/23/11/1852.full) for full details on the method.
 
-To run this method, use something like:
+To run this method you should run:
 
 ```
-bash ./scripts/NGS_F.sh ./scripts/ngsF_og.conf
+bash ./scripts/F.sh ./scripts/F_TAXON.conf
 ```
+
+with the proper taxon name filled in.
 
 ## Input files
 
 #### Scripts
 
-Script filename: `Inbreeding_Coefficients_Estmiator.sh`
-example configuration file: `Inbreeding_Coefficients_Estmiator.conf`
+Script filename: `F.sh`
+example configuration file: `F_TAXON.conf`
 
 #### Necessary input files
-- `${DATA_DIR}/${TAXON}_samples.txt` bam list
+- `data/TAXON_samples.txt` bam list
 
 ## Output files
 
-- `${RESULTS_DIR}/${TAXON}.approx_indF` results from approximate EM calculation--used as a prior for full EM
-- `${RESULTS_DIR}/${TAXON}.approx_indF.pars` binary file
-- `${RESULTS_DIR}/${TAXON}.indF` inbreeding coefficient results
-- `${RESULTS_DIR}/${TAXON}.indF.pars` binary file
+- `results/TAXON.approx_indF` results from approximate EM calculation--used as a prior for full EM
+- `results/TAXON.approx_indF.pars` binary file
+- `results/TAXON.indF` inbreeding coefficient results
+- `results/TAXON.indF.pars` binary file
 
 Final results are in the `*.indF` file. Files labeled `*.approx.indF` are rough estimate files to speed up analysis in the full EM step of the calculation.
 
