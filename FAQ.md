@@ -21,3 +21,7 @@ Answer: We are working on [tutorials](https://github.com/arundurvasula/angsd-wra
 **Question: Do I need an outgroup sequence to use ANGSD and angsd-wrapper?**
 
 Answer: It is necessary to have an outgroup sequence to infer the ancestral state of the mutations and to estimate the derived site frequency spectrum. However, many of the descriptive statistics calculated by ANGSD are not dependent on the ancestral state of mutations. If not outgroup sequence is available, include the path to the reference sequence when asked for the outgroup.
+
+**Question: Do I need to include inbreeding coefficients in my analyses?**
+
+Answer: Yes, angsd-wrapper requires the input of inbreeding coefficients in most analyses. If you prefer not to incorporate inbreeding, create a file with 0 on a new line for each individual in your population(s), i.e. assume complete outcrossing, and link to this file in the required places.
