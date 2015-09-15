@@ -119,3 +119,11 @@ Then we just have to change one variable in the `Admixutre.conf` file.
 The variable `K` specifies the ending point for the number of ancestral populations to run admixture with (starting ith 2). For example, if `K=5`, admixture will be run from K={2,3,4,5}. Now we can submit it like this:
 
     sbatch -p bigmemm scripts/Admixture.sh scripts/Admixture.conf
+
+Once this has finished running, you can copy over the results (`*.qopt`) and view them in the graphing application.
+
+    $scp name@server.edu:~/rilab/aw-tutorial/test.3.qopt ./
+
+The results should look something like this:
+
+![](http://i.imgur.com/hTYhnTo.png)
