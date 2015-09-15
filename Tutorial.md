@@ -104,3 +104,18 @@ Once you upload the file into the web app, you should get two graphs that look l
 ![](http://i.imgur.com/ZjfQhhZ.png)
 
 You can view these graphs interactively by using the controls on the side. You can switch between estimators of theta and neutrality statistics with the drop down menus and zoom in on regions of interest with the Base start and end position number fields. You can also add lowess curves to the graphs and include gene annotations by uploading a GFF3 file that corresponds to your species. 
+
+## Admixture analysis
+
+In order to carry out admixture analysis, we have to compile the ngsAdmix program. 
+
+    cd ngsPopGen
+    g++ ngsadmix32.cpp -O3 -lpthread -lz -o NGSadmix
+
+Then we just have to change one variable in the `Admixutre.conf` file.
+
+    TAXON=test
+
+The variable `K` specifies the ending point for the number of ancestral populations to run admixture with (starting ith 2). For example, if `K=5`, admixture will be run from K={2,3,4,5}. Now we can submit it like this:
+
+    sbatch -p bigmemm scripts/Admixture.sh scripts/Admixture.conf
