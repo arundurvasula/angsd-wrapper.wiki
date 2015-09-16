@@ -30,7 +30,7 @@ with the proper taxon name filled in. See the [method page](https://github.com/a
 ## Output files
 - `results/TAXON_Diversity.thetas.gz` diversity stats
 
-## Mandatory `FST_TAXON1.TAXON2.conf` Variables
+## Mandatory `THETAS_TAXON.conf` Variables
 - `DO_SAF` create SFS (default=2)
 - `UNIQUE_ONLY` uniquely mapped reads (default=1)
 - `MIN_BASEQUAL` minimum base quality (default=20)
@@ -47,7 +47,7 @@ with the proper taxon name filled in. See the [method page](https://github.com/a
 - `WIN` window size for sliding window analysis (default=50000)
 - `STEP` step size for sliding window analysis (default=10000)
 
-no defaults (necessary in .conf):
+## Optional `THETAS_TAXON.conf` Variables:
 - `UNIX_USER` this variable fills in absolute paths for the rest of the config file and script. It should match the name of the user's home directory.
 - `PROJECT_DIR` absolute path to the location of the analysis folder
 - `ANGSD_DIR`=`${PROJECT_DIR}/angsd`
