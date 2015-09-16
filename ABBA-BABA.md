@@ -20,7 +20,9 @@ with the proper taxon name filled in.
 
 ## Output files
 
-- `results/TAXON_DerivedSFS`
+- `results/TAXON.abbababa.txt`
+- `results/TAXON.D.abbababa`
+- `results/TAXON.D.arg`
 
 ## Mandatory `ABBA_BABA_TAXON.conf` Variables
 
