@@ -25,3 +25,15 @@ Answer: It is necessary to have an outgroup sequence to infer the ancestral stat
 **Question: Do I need to include inbreeding coefficients in my analyses?**
 
 Answer: Yes, angsd-wrapper requires the input of inbreeding coefficients in most analyses. If you prefer not to incorporate inbreeding, create a file with 0 on a new line for each individual in your population(s), i.e. assume complete outcrossing, and link to this file in the required places.
+
+**Question: ANGSD complained about not being able to find a chromosome even though it's in my reference sequence.**
+
+Answer: This issue is caused by out of order chromosomes in your reference. You can fix this in the following way:
+
+    for i in `seq 1 12`; do samtools faidx ref.fa $i >> sorted_ref.fa; done
+
+Where 12 is the number of chromosomes. Then gzip your fasta and run
+
+    samtools faidx sorted_ref.fa.gz
+
+to get your .fai file.
