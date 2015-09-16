@@ -17,9 +17,9 @@ Great! Now we're ready to get the example data.
     $ wget http://de.iplantcollaborative.org/dl/d/3A541C91-A66A-4651-949D-4E65028C4A2F/iplant.zip
     $ unzip -j iplant.zip
 
-The example data should now be in the data folder. Now we need to change the `Common_Variables.conf` file to point to the correct paths.
+The example data should now be in the data folder. Now we need to change the `common.conf` file to point to the correct paths.
 
-    $ nano scripts/Common_Variables.conf
+    $ nano scripts/common.conf
 
 Modify this line to point to your cloned directory:
 
@@ -32,7 +32,7 @@ And these two lines to point to the reference and ancestral sequences.
     #   Ancestral sequence
     ANC_SEQ=${DATA_DIR}/ancestral.merid_japonica_chr.fa.gz
 
-Great! Now we're ready to calculate a site frequency spectrum on the data. The script to do this is called `scripts/Site_Frequency_Spectrum.sh` and the variables are stored in `scripts/Site_Frequency_Spectrum.conf`
+Great! Now we're ready to calculate a site frequency spectrum on the data. The script to do this is called `scripts/SFS.sh` and the variables are stored in `scripts/SFS.conf`
 
 ## Site Frequency Spectrum
 
@@ -44,7 +44,7 @@ In the configuration file, we need to point the `TAXON` variable to our test dat
 
 Now we can run the site frequency spectrum calculation by running the script:
 
-    $ sbatch -p bigmemm scripts/Site_Frequency_Spectrum.sh scripts/Site_Frequency_Spectrum.conf
+    $ sbatch -p bigmemm scripts/SFS.sh scripts/SFS.conf
 
 You should get a few files in your results directory. The one that contains the site frequency spectrum to graph is called `test_DerivedSFS`. The other files can be used as inputs to other commands. In order to graph the site frequency spectrum, we need to open up the shiny web app. If the server you are connected to has a web browser, you can do it directly on there. If it doesn't, you need to copy the results onto your local computer and run the web app there.
 
@@ -78,7 +78,7 @@ A webpage should open up in your browser. To graph the site frequency spectrum, 
 
 #Theta calculation
 
-Running estimation of theta is very simple now that we've gotten everything set up. We need to modify one line in the `Thetas_Calculator.sh` script:
+Running estimation of theta is very simple now that we've gotten everything set up. We need to modify one line in the `THETAS.sh` script:
 
     TAXON=test
 
@@ -93,7 +93,7 @@ You can also turn off sliding windows with:
 
 Great! Now we can run the script:
 
-    sbatch -p bigmemm scripts/Thetas_Calculator.sh scripts/Thetas_Calculator.conf
+    sbatch -p bigmemm scripts/THETAS.sh scripts/THETAS.conf
 
 We can visualize this the same way as before with the site frequency spectrum. The file we are interested in is called test_Diversity.thetas.gz.pestPG:
 
@@ -112,13 +112,13 @@ In order to carry out admixture analysis, we have to compile the ngsAdmix progra
     cd ngsPopGen
     g++ ngsadmix32.cpp -O3 -lpthread -lz -o NGSadmix
 
-Then we just have to change one variable in the `Admixutre.conf` file.
+Then we just have to change one variable in the `ADMIX.conf` file.
 
     TAXON=test
 
 The variable `K` specifies the ending point for the number of ancestral populations to run admixture with (starting ith 2). For example, if `K=5`, admixture will be run from K={2,3,4,5}. Now we can submit it like this:
 
-    sbatch -p bigmemm scripts/Admixture.sh scripts/Admixture.conf
+    sbatch -p bigmemm scripts/ADMIX.sh scripts/ADMIX.conf
 
 Once this has finished running, you can copy over the results (`*.qopt`) and view them in the graphing application.
 
