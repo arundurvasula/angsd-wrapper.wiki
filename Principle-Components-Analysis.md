@@ -3,10 +3,10 @@ NGS PopGen PCA calculation. See [NGSPopGen](https://github.com/mfumagalli/ngsPop
 To use this method, you would run:
 
 ```
-bash ./scripts/PCA.sh ./scripts/PCA_TAXON.conf
+bash ./scripts/PCA.sh ./scripts/PCA.conf
 ```
 
-with the proper taxon name filled in.
+with the proper taxon name filled in the configuration file.
 
 ## Input files
 
