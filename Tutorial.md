@@ -122,8 +122,26 @@ The variable `K` specifies the ending point for the number of ancestral populati
 
 Once this has finished running, you can copy over the results (`*.qopt`) and view them in the graphing application.
 
-    $scp name@server.edu:~/rilab/aw-tutorial/test.3.qopt ./
+    $scp name@server.edu:~/rilab/aw-tutorial/results/test.3.qopt ./
 
 The results should look something like this:
 
 ![](http://i.imgur.com/hTYhnTo.png)
+
+##PCA
+
+Running a PCA is pretty straightforward. The only variable you need to change is the `TAXON` variable:
+
+    TAXON=test
+
+And we can run the analysis with 
+    
+    sbatch -p bigmemm scripts/PCA.sh scripts/PCA.conf
+
+We can visualize the result by copying over the `.covar` file:
+
+    $scp name@server.edu:~/rilab/aw-tutorial/results/test_geno.covar ./
+
+In the graphing application, switch to the PCA tab and upload the file. You should get something like this:
+
+![](http://i.imgur.com/RMOheV1.png)
