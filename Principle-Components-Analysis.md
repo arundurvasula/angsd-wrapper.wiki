@@ -16,11 +16,11 @@ with the proper taxon name filled in.
 
 #### Necessary input files
 - `data/TAXON_samples.txt` bam list
-- `data/TAXON_F.txt` inbreeding coefficients
 
 ## Output files
 
-- `results/TAXON_DerivedSFS`
+- `results/TAXON_test_PCA.covar` (file to graph)
+- `results/TAXON_test_PCA.geno`
 
 ## Mandatory `PCA.conf` Variables
 
@@ -34,7 +34,6 @@ with the proper taxon name filled in.
 - `MIN_IND` minimum number of individuals needed to use site (default=1)
 - `MIN_MAPQ` minimum base mapping quality to use (default=30)
 - `N_CORES` number of cores to use (default=32)
-- `DO_FASTA` create fasta file (default=2)
 - `DO_COUNTS` count bases at each site after filtering (default=1)
 - `DO_ABBABABA` sample a random base at each position (default=1)
 - `CHECK_BAM_HEADERS` check bam headers (default=0)
