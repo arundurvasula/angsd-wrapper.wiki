@@ -1,11 +1,11 @@
 ## Installation
 
-Welcome! This is a short guide to population genetics analysis using angsd-wrapper. We will be using a test data set containing sequence from *Oryza sativa* and *Oryza glumaepetula*. First, we need to clone the angsd-wrapper repository. You need to have git installed to do this. Alternatively, you can download a zip file from the [releases page](https://github.com/arundurvasula/angsd-wrapper/releases) or use the download zip button on the home page of the repository.
+Welcome! This is a short guide to population genetics analysis using ANGSD-wrapper. We will be using a test data set containing sequence from *Oryza sativa* and *Oryza glumaepetula*. First, we need to clone the ANGSD-wrapper repository. You need to have git installed to do this. Alternatively, you can download a zip file from the [releases page](https://github.com/arundurvasula/angsd-wrapper/releases) or use the download zip button on the home page of the repository.
 
     $ git clone https://github.com/arundurvasula/angsd-wrapper.git aw-tutorial
     $ cd aw-tutorial/
 
-angsd-wrapper comes with its own version of ANGSD to prevent compatibility breaking changes in ANGSD from affecting angsd-wrapper and comes with a few other programs. In order to compile these programs, you must run make:
+ANGSD-wrapper comes with its own version of ANGSD so that changes made in ANGSD will not break compatibility with ANGSD-wrapper. Also ANGSD-wrapper is bundled with a few related programs. In order to compile these programs, you must run make:
 
     $ cd angsd; make
     $ cd ../ngsPopGen/; make
@@ -21,11 +21,11 @@ The example data should now be in the data folder. Now we need to change the `co
 
     $ nano scripts/common.conf
 
-Modify this line to point to your cloned directory:
+Modify this line to provide the path to your cloned directory:
 
     PROJECT_DIR=${HOME}/rilab/aw-tutorial
 
-And these two lines to point to the reference and ancestral sequences.
+Also thee two lines need to provide the path to the reference and ancestral sequences.
 
     #   Reference genome sequence
     REF_SEQ=${DATA_DIR}/reference.Oryza_sativa.IRGSP-1.0.23.dna.genome_chr.fa.gz
@@ -46,16 +46,16 @@ Now we can run the site frequency spectrum calculation by running the script:
 
     $ sbatch -p bigmemm scripts/SFS.sh scripts/SFS.conf
 
-You should get a few files in your results directory. The one that contains the site frequency spectrum to graph is called `test_DerivedSFS`. The other files can be used as inputs to other commands. In order to graph the site frequency spectrum, we need to open up the shiny web app. If the server you are connected to has a web browser, you can do it directly on there. If it doesn't, you need to copy the results onto your local computer and run the web app there.
+This should result in the generation of several new files in your results directory. The one that contains the site frequency spectrum to graph is called `test_DerivedSFS`. The other files can be used as inputs to other commands. In order to graph the site frequency spectrum, we need to open up the shiny web app. If the server you are connected to has a web browser, you can do it directly on there. If it doesn't, you need to copy the results onto your local computer and run the web app there.
 
-If this is the case, you need to clone angsd-wrapper on your local computer: 
+If this is the case, you need to clone ANGSD-wrapper on your local computer: 
 
     $ git clone https://github.com/arundurvasula/angsd-wrapper.git aw-tutorial
     $ cd aw-tutorial
 
 And copy your results file (I use `scp`):
 
-    $ scp name@server.address.edu:~/rilab/aw-tutorial/results/test_DerivedSFS ./
+    $ scp name@server.address.edu:~/sandbox/aw-tutorial/results/test_DerivedSFS ./
 
 You need to make sure you have the dependencies installed:
 
@@ -78,7 +78,7 @@ A webpage should open up in your browser. To graph the site frequency spectrum, 
 
 #Theta calculation
 
-Running estimation of theta is very simple now that we've gotten everything set up. We need to modify one line in the `THETAS.sh` script:
+Running estimation of theta=4Nu is very simple now that we've gotten everything set up. We need to modify one line in the `THETAS.sh` script:
 
     TAXON=test
 
@@ -97,7 +97,7 @@ Great! Now we can run the script:
 
 We can visualize this the same way as before with the site frequency spectrum. The file we are interested in is called test_Diversity.thetas.gz.pestPG:
 
-    $scp name@server.address.edu:~/rilab/aw-tutorial/results/test_Diversity.thetas.gz.pestPG ./
+    $scp name@server.address.edu:~/sandbox/aw-tutorial/results/test_Diversity.thetas.gz.pestPG ./
 
 Once you upload the file into the web app, you should get two graphs that look like this:
 ![](http://i.imgur.com/gZemo59.png)
@@ -116,7 +116,7 @@ Then we just have to change one variable in the `ADMIX.conf` file.
 
     TAXON=test
 
-The variable `K` specifies the ending point for the number of ancestral populations to run admixture with (starting ith 2). For example, if `K=5`, admixture will be run from K={2,3,4,5}. Now we can submit it like this:
+The variable `K` specifies the ending point for the number of ancestral populations to run admixture with (starting with 2). For example, if `K=5`, admixture will be run from K={2,3,4,5}. Now we can submit it like this:
 
     sbatch -p bigmemm scripts/ADMIX.sh scripts/ADMIX.conf
 
