@@ -25,7 +25,7 @@ Modify this line to provide the path to your cloned directory:
 
     PROJECT_DIR=${HOME}/rilab/aw-tutorial
 
-Also thee two lines need to provide the path to the reference and ancestral sequences.
+Also these two lines need to provide the path to the reference and ancestral sequences.
 
     #   Reference genome sequence
     REF_SEQ=${DATA_DIR}/reference.Oryza_sativa.IRGSP-1.0.23.dna.genome_chr.fa.gz
@@ -78,7 +78,7 @@ A webpage should open up in your browser. To graph the site frequency spectrum, 
 
 #Theta calculation
 
-Running estimation of theta=4Nu is very simple now that we've gotten everything set up. We need to modify one line in the `THETAS.sh` script:
+Running estimation of theta=4Nu is very simple now that we've gotten everything set up. We need to modify one line in the `THETAS.conf` file:
 
     TAXON=test
 
@@ -130,7 +130,7 @@ The results should look something like this:
 
 ##PCA
 
-Running a PCA is pretty straightforward. The only variable you need to change is the `TAXON` variable:
+Running a PCA is pretty straightforward. The only variable you need to change is the `TAXON` variable in the `PCA.conf` file:
 
     TAXON=test
 
