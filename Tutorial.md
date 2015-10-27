@@ -33,6 +33,10 @@ Also these two lines need to provide the path to the reference and ancestral seq
     #   Ancestral sequence
     ANC_SEQ=${DATA_DIR}/ancestral.merid_japonica_chr.fa.gz
 
+We also need to set the region to analyze in the same file:
+    
+    REGIONS="12:"
+
 Great! Now we're ready to calculate a site frequency spectrum on the data. The script to do this is called `scripts/SFS.sh` and the variables are stored in `scripts/SFS.conf`
 
 ## Site Frequency Spectrum
