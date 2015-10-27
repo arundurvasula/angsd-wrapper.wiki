@@ -47,7 +47,7 @@ Now we can run the site frequency spectrum calculation by running the script:
 
     $ sbatch -p bigmemm scripts/SFS.sh scripts/SFS.conf
 
-This should result in the generation of several new files in your results directory. The one that contains the site frequency spectrum to graph is called `test_DerivedSFS`. The other files can be used as inputs to other commands. In order to graph the site frequency spectrum, we need to open up the shiny web app. If the server you are connected to has a web browser, you can do it directly on there. If it doesn't, you need to copy the results onto your local computer and run the web app there.
+Note that if you aren't using slurm you should submit this job to your cluster queuing system the way you usually do (sbatch is slurm's command to submit jobs). This should result in the generation of several new files in your results directory. The one that contains the site frequency spectrum to graph is called `test_DerivedSFS`. The other files can be used as inputs to other commands. In order to graph the site frequency spectrum, we need to open up the shiny web app. If the server you are connected to has a web browser, you can do it directly on there. If it doesn't, you need to copy the results onto your local computer and run the web app there.
 
 If this is the case, you need to clone ANGSD-wrapper on your local computer: 
 
