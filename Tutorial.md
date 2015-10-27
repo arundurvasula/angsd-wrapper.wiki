@@ -5,7 +5,7 @@ Welcome! This is a short guide to population genetics analysis using ANGSD-wrapp
     $ git clone https://github.com/arundurvasula/angsd-wrapper.git aw-tutorial
     $ cd aw-tutorial/
 
-ANGSD-wrapper comes with its own version of ANGSD so that changes made in ANGSD will not break compatibility with ANGSD-wrapper. Also ANGSD-wrapper is bundled with a few related programs. In order to compile these programs, you must run make:
+This command will clone the main ANGSD-wrapper repository into a folder called `aw-tutorial`. In order to clone it into a different name, supply the folder name as an argument. ANGSD-wrapper comes with its own version of ANGSD so that changes made in ANGSD will not break compatibility with ANGSD-wrapper. Also ANGSD-wrapper is bundled with a few related programs. In order to compile these programs, you must run make:
 
     $ cd angsd; make
     $ cd ../ngsPopGen/; make
