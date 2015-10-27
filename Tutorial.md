@@ -19,6 +19,7 @@ Great! Now we're ready to get the example data.
 
 The example data should now be in the data folder. Now we need to change the `common.conf` file to point to the correct paths.
 
+    $ cd ..
     $ nano scripts/common.conf
 
 Modify this line to provide the path to your cloned directory:
