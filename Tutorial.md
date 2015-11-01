@@ -37,6 +37,15 @@ We also need to set the region to analyze in the same file:
     
     REGIONS="12:"
 
+You should also create a results directory if it does not already exist:
+
+    $ mkdir results
+
+Finally, we need to index the fasta references. This can be accomplished with samtools:
+
+    $ samtools faidx data/reference.Oryza_sativa.IRGSP-1.0.23.dna.genome_chr.fa.gz
+    $ samtools faidx data/ancestral.merid_japonica_chr.fa.gz
+
 Great! Now we're ready to calculate a site frequency spectrum on the data. The script to do this is called `scripts/SFS.sh` and the variables are stored in `scripts/SFS.conf`
 
 ## Site Frequency Spectrum
