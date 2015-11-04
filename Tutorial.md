@@ -161,3 +161,6 @@ We can visualize the result by copying over the `.covar` file:
 In the graphing application, switch to the PCA tab and upload the file. You should get something like this:
 
 ![](http://i.imgur.com/RMOheV1.png)
+
+
+You should have a basic idea of how to use ANGSD-wrapper from here. If you would like to prepare your data for analysis, we recommend the sequence handling repository from the Morrell Lab here: https://github.com/MorrellLAB/sequence_handling
