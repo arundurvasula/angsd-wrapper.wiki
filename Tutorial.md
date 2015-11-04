@@ -43,7 +43,7 @@ You should also create a results directory if it does not already exist:
 
     $ mkdir results
 
-Finally, we need to index the fasta references. This can be accomplished with samtools:
+Finally, we need to index the fasta references. This can be accomplished with samtools (note that this should be already installed and on your path. If it isn't, see [here](http://www.htslib.org/download/) for installation instructions):
 
     $ samtools faidx data/reference.Oryza_sativa.IRGSP-1.0.23.dna.genome_chr.fa.gz
     $ samtools faidx data/ancestral.merid_japonica_chr.fa.gz
