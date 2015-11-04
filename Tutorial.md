@@ -11,7 +11,9 @@ This command will clone the main ANGSD-wrapper repository into a folder called `
     $ cd ../ngsPopGen/; make
     $ cd ../ngsF/; make
 
-Great! Now we're ready to get the example data.
+If you have an error that looks like this: `/usr/bin/ld: cannot find -lz` while compiling ANGSD, you may need to use a different version of zlib on your system. You may need to contact a system administrator. See the [installation instructions](https://github.com/arundurvasula/angsd-wrapper/wiki/Installation) for more details.
+
+After successful installation we are ready to get the example data.
 
     $ cd ../data
     $ wget http://de.iplantcollaborative.org/dl/d/3A541C91-A66A-4651-949D-4E65028C4A2F/iplant.zip
